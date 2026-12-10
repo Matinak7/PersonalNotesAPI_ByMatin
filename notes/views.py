@@ -9,11 +9,6 @@ from .serializers import NoteSerializer, RegisterSerializer
 
 
 
-
-
-
-
-
 class RegisterView(generics.CreateAPIView):
     queryset = User.objects.all()
     serializer_class = RegisterSerializer

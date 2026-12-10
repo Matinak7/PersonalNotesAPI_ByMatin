@@ -3,12 +3,6 @@ from rest_framework.routers import DefaultRouter
 from .views import LoginView, NoteViewSet, RegisterView
 
 
-
-
-
-
-
-
 router = DefaultRouter()
 router.register("notes", NoteViewSet, basename="note")
 
